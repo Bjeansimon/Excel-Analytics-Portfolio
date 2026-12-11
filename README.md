@@ -1,4 +1,6 @@
 # Excel Analytics Portfolio
+ 
+ <img width="721" height="744" alt="image" src="https://github.com/user-attachments/assets/8eb64a31-2d96-48fb-bc04-d48c1a35c77e" />
 
 ## About This Portfolio
 
